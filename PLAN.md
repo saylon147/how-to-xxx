@@ -5,14 +5,14 @@
 | 优先级 | 主题 | 实践状态 | 归档状态 | 建议目录 |
 |---|---|---|---|---|
 | P1 | 微信小程序发布 | 已发布、备案完成，可按名称搜索进入 | [已归档 · partial](docs/wechat/mini-program/publish-workflow.md) | docs/wechat/mini-program/ |
-| P1 | 微信小游戏发布 | 审核通过，备案进行中（2026-12-10 用户确认） | 待整理 | docs/wechat/mini-game/ |
+| P1 | 微信小游戏发布 | 审核通过，备案进行中（2026-12-10 用户确认） | [已阶段归档 · partial](docs/wechat/mini-game/publish-workflow.md) | docs/wechat/mini-game/ |
 | P1 | Git CLI 同步训练 | 2026-11-26 结课，9/9 | 待整理 | docs/git/cli/ |
 | P2 | 自建网站 | 待实践 | 待记录 | docs/web/website-deployment/ |
 | P2 | Blender | 课程中 | 阶段结束后整理 | docs/blender/ |
 | P2 | Unity Rendering | 课程中 | 阶段结束后整理 | docs/unity/rendering/ |
 
 ## 当前执行阶段
-Phase 01 已于 2026-12-10 完成首次归档，范围见[专项任务计划](plans/phase-01-wechat-mini-program.md)。待有脱敏记录时补充备案节点、首次发布时间和后续版本真机验收。微信小游戏、Git CLI 等仍列后续待办。
+Phase 01 已于 2026-12-10 完成微信小程序首次归档，范围见[专项任务计划](plans/phase-01-wechat-mini-program.md)。微信小游戏已单独建立阶段记录，取得备案结果、正式发布及普通用户启动记录后，补入小游戏条目。Git CLI 等仍列后续待办。
 
 ## 首批任务验收
 - 微信小程序：从注册、开发测试、审核备案到发布验证，记录真实问题与解决方法；来源 wx-tripfolio 和用户记录。

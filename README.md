@@ -11,6 +11,7 @@
 ## 知识索引
 
 - [微信小程序从开发准备到正式发布](docs/wechat/mini-program/publish-workflow.md)（workflow · partial）　个人主体首发实践，涵盖双端测试、版本审核、备案跟踪和上线验收。
+- [微信小游戏首发准备、审核与备案](docs/wechat/mini-game/publish-workflow.md)（workflow · partial）　个人主体免费单机案例，涵盖扫码预览、游戏内容材料、隐私与适龄自评。版本审核已通过，备案进行中。
 
 ## 来源
 - [learning-course-template](https://github.com/saylon147/learning-course-template)：交互式学习及课程复盘
