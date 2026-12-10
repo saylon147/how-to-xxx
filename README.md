@@ -9,7 +9,8 @@
 - [临时收集区](inbox/README.md)
 
 ## 知识索引
-目前尚无已归档的正式条目。首批任务见 PLAN.md。后续每次归档新增对应条目链接，并注明状态。
+
+- [微信小程序从开发准备到正式发布](docs/wechat/mini-program/publish-workflow.md)（workflow · partial）　个人主体首发实践，涵盖双端测试、版本审核、备案跟踪和上线验收。
 
 ## 来源
 - [learning-course-template](https://github.com/saylon147/learning-course-template)：交互式学习及课程复盘
