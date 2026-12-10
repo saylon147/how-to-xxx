@@ -5,7 +5,7 @@
 | 优先级 | 主题 | 实践状态 | 归档状态 | 建议目录 |
 |---|---|---|---|---|
 | P1 | 微信小程序发布 | 已发布、备案完成，可按名称搜索进入 | [已归档 · partial](docs/wechat/mini-program/publish-workflow.md) | docs/wechat/mini-program/ |
-| P1 | 微信小游戏发布 | 审核通过、待备案 | 待整理 | docs/wechat/mini-game/ |
+| P1 | 微信小游戏发布 | 审核通过，备案进行中（2026-12-10 用户确认） | 待整理 | docs/wechat/mini-game/ |
 | P1 | Git CLI 同步训练 | 2026-11-26 结课，9/9 | 待整理 | docs/git/cli/ |
 | P2 | 自建网站 | 待实践 | 待记录 | docs/web/website-deployment/ |
 | P2 | Blender | 课程中 | 阶段结束后整理 | docs/blender/ |
