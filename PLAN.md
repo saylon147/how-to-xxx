@@ -11,6 +11,9 @@
 | P2 | Blender | 课程中 | 阶段结束后整理 | docs/blender/ |
 | P2 | Unity Rendering | 课程中 | 阶段结束后整理 | docs/unity/rendering/ |
 
+## 当前执行阶段
+Phase 01：仅归档微信小程序通用发布流程，详见 [专项任务计划](plans/phase-01-wechat-mini-program.md)。微信小游戏、Git CLI 等暂列后续待办，本阶段不同时开展。优先验证归档规范，不总结来源项目的业务功能。
+
 ## 首批任务验收
 - 微信小程序：从注册、开发测试、审核备案到发布验证，记录真实问题与解决方法；来源 wx-tripfolio 和用户记录。
 - 微信小游戏：整理已完成环节，区分与小程序差异；备案及广告等未验证环节不得写成完成。来源 wx-minigame-01。
